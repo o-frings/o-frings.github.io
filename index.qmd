@@ -35,3 +35,7 @@ title: "Oliver Frings"
 ## Education
 
 [2023–2026]{.when} [PhD in Economics]{.what} [[AgroParisTech](https://www.agroparistech.fr/) · Bureau d'Économie Théorique et Appliquée (BETA), Nancy — thesis [*Pricing Credibility: Supply-Side Integrity and Public Support in Nature Markets*](research.qmd#pricing-credibility), defended 10 December 2026]{.meta}
+
+[2020–2022]{.when} [MSc in European Forestry]{.what} [Erasmus Mundus double degree · University of Eastern Finland, University of Lleida, and INRAE, BETA — master's thesis published in [*Ecological Economics*](https://doi.org/10.1016/j.ecolecon.2023.107944) (2023)]{.meta}
+
+[2016–2020]{.when} [BSc in Forest Sciences]{.what} [Dresden University of Technology, Dresden]{.meta}
