@@ -6,7 +6,7 @@ project:
 
 website:
   title: "Oliver Frings"
-  description: "Oliver Frings — economist working on carbon market integrity and public preferences for climate and forest policy. PhD candidate at AgroParisTech and the Climate Economics Chair, Paris."
+  description: "Oliver Frings — economist working on carbon market integrity and public preferences for climate and forest policy. PhD in economics from AgroParisTech; research fellow at the Climate Economics Chair, Paris."
   site-url: https://o-frings.github.io
   favicon: assets/favicon.svg
   image: assets/profile.jpg
@@ -57,10 +57,12 @@ format:
           "name": "Oliver Frings",
           "url": "https://o-frings.github.io",
           "image": "https://o-frings.github.io/assets/profile.jpg",
-          "jobTitle": "PhD Candidate in Economics",
+          "jobTitle": "Research Fellow",
           "worksFor": [
-            {"@type": "Organization", "name": "AgroParisTech"},
             {"@type": "Organization", "name": "Climate Economics Chair"}
+          ],
+          "alumniOf": [
+            {"@type": "CollegeOrUniversity", "name": "AgroParisTech"}
           ],
           "affiliation": [
             {"@type": "Organization", "name": "University of Cambridge, Department of Land Economy"},

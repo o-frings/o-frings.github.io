@@ -1,5 +1,5 @@
 ---
-description: "Oliver Frings — PhD candidate in economics at AgroParisTech and the Climate Economics Chair, Paris. Carbon market integrity and public preferences for climate and forest policy."
+description: "Oliver Frings — PhD in economics (AgroParisTech, 2026), research fellow at the Climate Economics Chair, Paris. Carbon market integrity and public preferences for climate and forest policy."
 title: "Oliver Frings"
 ---
 
@@ -24,16 +24,14 @@ title: "Oliver Frings"
 
 [**Two Countries, One Divide** — fear of climate change splits public support for forest conservation the same way in Austria and France. [More →](research.qmd#two-countries-one-divide)]{.meta}
 
-[**The Net Climate Value of Carbon Credits** — 9–57% of a verified forest carbon tonne survives as net climate value once leakage, storage duration, and reversal risk are priced together. [More →](research.qmd#net-climate-value)]{.meta}
-
-## Upcoming events
-
-[10 Dec. 2026]{.when} [PhD defence]{.what} [*Pricing Credibility: Supply-Side Integrity and Public Support in Nature Markets* · AgroParisTech, Nancy]{.meta}
+[**The Net Climate Value of Carbon Credits** — 8–49% of a verified forest carbon tonne survives as net climate value once leakage, storage duration, and reversal risk are priced together. [More →](research.qmd#net-climate-value)]{.meta}
 
 ## Positions
-
-[2023–present]{.when} [PhD Candidate in Economics]{.what} [[AgroParisTech](https://www.agroparistech.fr/) · Bureau d'Économie Théorique et Appliquée (BETA), Nancy — thesis *Pricing Credibility: Supply-Side Integrity and Public Support in Nature Markets*, defence 10 December 2026]{.meta}
 
 [2025–present]{.when} [Research Fellow]{.what} [[Climate Economics Chair](https://www.chaireeconomieduclimat.org/en/), Paris]{.meta}
 
 [2025–present]{.when} [Visiting Scholar]{.what} [Department of Land Economy ([C-EENRG](https://www.ceenrg.landecon.cam.ac.uk/)) and Darwin College, University of Cambridge]{.meta}
+
+## Education
+
+[2023–2026]{.when} [PhD in Economics]{.what} [[AgroParisTech](https://www.agroparistech.fr/) · Bureau d'Économie Théorique et Appliquée (BETA), Nancy — thesis [*Pricing Credibility: Supply-Side Integrity and Public Support in Nature Markets*](research.qmd#pricing-credibility), defended 10 December 2026]{.meta}
